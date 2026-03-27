@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumati - Organization</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#06060a;--card:rgba(255,255,255,0.035);--card2:rgba(255,255,255,0.06);--border:rgba(255,255,255,0.07);--line:rgba(255,255,255,0.08);--text:#f0f0f0;--dim:rgba(255,255,255,0.4);--teal:#4ecdc4;--coral:#ff6b6b;--gold:#fbb45b;--purple:#a78bfa;--blue:#60a5fa;--green:#34d399;--pink:#f472b6;--orange:#fb923c}
+body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse 80% 50% at 20% 15%,rgba(78,205,196,0.05) 0%,transparent 50%),radial-gradient(ellipse 60% 40% at 80% 85%,rgba(167,139,250,0.03) 0%,transparent 50%);pointer-events:none}
+.p{position:relative;z-index:1;padding:40px 20px 80px;max-width:1400px;margin:0 auto}
+.hd{text-align:center;margin-bottom:44px}
+.hd h1{font-size:1.8rem;font-weight:700;letter-spacing:-1px;background:linear-gradient(135deg,var(--teal),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:4px}
+.hd p{color:var(--dim);font-size:0.8rem}
+
+/* Nodes */
+.n{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--card);border:1px solid var(--border);border-radius:14px;cursor:pointer;transition:all .3s cubic-bezier(.16,1,.3,1);min-width:170px}
+.n:hover{background:var(--card2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4);border-color:rgba(255,255,255,.12)}
+.av{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.75rem;flex-shrink:0}
+.nm{font-size:.8rem;font-weight:600}.rl{font-size:.65rem;color:var(--dim);margin-top:1px}
+
+.s{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--card);border:1px solid var(--border);border-radius:10px;cursor:pointer;transition:all .3s}
+.s:hover{background:var(--card2);transform:translateY(-2px)}
+.sa{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.6rem;flex-shrink:0}
+.sn{font-size:.7rem;font-weight:500}.sr{font-size:.58rem;color:var(--dim)}
+
+/* Layout */
+.row{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.div{width:70%;height:1px;background:var(--line);margin:24px auto}
+.lb{text-align:center;font-size:.58rem;text-transform:uppercase;letter-spacing:2px;color:var(--dim);background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:20px;padding:4px 14px;display:inline-block}
+.lw{text-align:center;margin-bottom:16px}
+.cn{width:1px;height:18px;background:var(--line);margin:0 auto}
+
+.z{border:1px solid var(--border);border-radius:18px;padding:18px;background:rgba(255,255,255,.01);display:flex;flex-direction:column;align-items:center;gap:10px}
+.zt{font-size:.55rem;text-transform:uppercase;letter-spacing:1.5px;padding:3px 12px;border-radius:12px;border:1px solid var(--border)}
+.zg{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.zr{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;width:100%}
+
+/* Two column layout */
+.cols{display:flex;gap:20px;width:100%}
+.col-l{flex:1;max-width:420px;display:flex;flex-direction:column;gap:14px}
+.col-r{flex:2;display:flex;flex-direction:column;gap:14px}
+
+/* Tip */
+.tip{position:fixed;background:rgba(10,10,18,.95);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;pointer-events:none;opacity:0;transition:opacity .15s;z-index:999}
+.tip.on{opacity:1}
+.tip b{font-size:.8rem;display:block}.tip i{font-size:.7rem;color:var(--dim);font-style:normal;display:block}.tip em{font-size:.6rem;color:var(--dim);font-style:normal;display:block;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="p">
+
+<div class="hd">
+  <h1>Lumati Organization</h1>
+  <p>Interactive Team Structure</p>
+</div>
+
+<!-- ═══ BOARD ═══ -->
+<div class="row">
+  <div class="n" style="border-color:var(--teal)" data-t="Ruta Laukien|Chairman|Lumati Holdings">
+    <div class="av" style="background:rgba(78,205,196,.15);color:var(--teal)">RL</div>
+    <div><div class="nm">Ruta Laukien</div><div class="rl">Chairman</div></div>
+  </div>
+  <div class="n" style="border-color:var(--teal)" data-t="David Perez|CEO|Lumati Holdings">
+    <div class="av" style="background:rgba(78,205,196,.15);color:var(--teal)">DP</div>
+    <div><div class="nm">David Perez</div><div class="rl">CEO</div></div>
+  </div>
+</div>
+
+<div class="div"></div>
+
+<!-- ═══ C-SUITE ═══ -->
+<div class="row">
+  <div class="n" style="border-left:3px solid var(--teal)" data-t="Gunnar Link|CFO|Finance & Accounting">
+    <div class="av" style="background:rgba(78,205,196,.12);color:var(--teal)">GL</div>
+    <div><div class="nm">Gunnar Link</div><div class="rl">CFO</div></div>
+  </div>
+  <div class="n" style="border-left:3px solid var(--teal)" data-t="Sam Whiting|CSO|Strategy, Sales, Labs, Marketing, Technology">
+    <div class="av" style="background:rgba(78,205,196,.12);color:var(--teal)">SW</div>
+    <div><div class="nm">Sam Whiting</div><div class="rl">CSO</div></div>
+  </div>
+</div>
+
+<div class="div"></div>
+
+<!-- ═══ TWO COLUMNS ═══ -->
+<div class="cols">
+
+<!-- ═══ LEFT: DAVID'S REPORTS ═══ -->
+<div class="col-l">
+  <div class="lw"><span class="lb">Reports to David Perez</span></div>
+
+  <!-- Clinic -->
+  <div class="z" style="border-color:rgba(255,107,107,.12)">
+    <div class="zt" style="color:var(--coral)">Clinic</div>
+    <div class="n" style="border-left:3px solid var(--coral)" data-t="Gregory Lane|Chief Wellness Officer|Clinical Treatments & Protocols — Reports to David">
+      <div class="av" style="background:rgba(255,107,107,.12);color:var(--coral)">GL</div>
+      <div><div class="nm">Gregory Lane</div><div class="rl">Chief Wellness Officer</div></div>
+    </div>
+    <div class="zg">
+      <div class="s" data-t="Geylin Castillo|Clinic Ops Manager|Day-to-day clinic operations"><div class="sa" style="background:rgba(255,107,107,.1);color:var(--coral)">GC</div><div><div class="sn">Geylin Castillo</div><div class="sr">Clinic Ops Manager</div></div></div>
+      <div class="s" data-t="Conner Ward|Lifestyle Programming|Clinical & lifestyle services"><div class="sa" style="background:rgba(255,107,107,.1);color:var(--coral)">CW</div><div><div class="sn">Conner Ward</div><div class="sr">Lifestyle Programming</div></div></div>
+    </div>
+    <div class="zt" style="color:var(--coral);font-size:.5rem">Clinical Staff</div>
+    <div class="zg">
+      <div class="s" data-t="Adrian Gollub-Messiah|Wellness Associate|Clinic"><div class="sa" style="background:rgba(255,107,107,.08);color:var(--coral)">AG</div><div><div class="sn">Adrian G-M</div><div class="sr">Wellness Associate</div></div></div>
+      <div class="s" data-t="Jocelyn Brueggeman|LPN|Clinic"><div class="sa" style="background:rgba(255,107,107,.08);color:var(--coral)">JB</div><div><div class="sn">Jocelyn B.</div><div class="sr">LPN</div></div></div>
+      <div class="s" data-t="Tanya Dafashy|Sonographer|Clinic"><div class="sa" style="background:rgba(255,107,107,.08);color:var(--coral)">TD</div><div><div class="sn">Tanya D.</div><div class="sr">Sonographer</div></div></div>
+      <div class="s" data-t="Tracy Terry|Nurse|Clinic"><div class="sa" style="background:rgba(255,107,107,.08);color:var(--coral)">TT</div><div><div class="sn">Tracy Terry</div><div class="sr">Nurse</div></div></div>
+      <div class="s" data-t="Iley Bigelow|Spa Assistant|Clinic"><div class="sa" style="background:rgba(255,107,107,.08);color:var(--coral)">IB</div><div><div class="sn">Iley Bigelow</div><div class="sr">Spa Assistant</div></div></div>
+      <div class="s" data-t="Wellness Synergy LLC|NLS Scans|Contractor"><div class="sa" style="background:rgba(255,107,107,.08);color:var(--coral)">WS</div><div><div class="sn">Wellness Synergy</div><div class="sr">NLS Scans</div></div></div>
+    </div>
+  </div>
+
+  <!-- Hospitality -->
+  <div class="z" style="border-color:rgba(251,146,60,.12)">
+    <div class="zt" style="color:var(--orange)">Hospitality</div>
+    <div class="n" style="border-left:3px solid var(--orange)" data-t="Paul Meek|Hospitality Division Lead|Hotel & resort partnerships">
+      <div class="av" style="background:rgba(251,146,60,.12);color:var(--orange)">PM</div>
+      <div><div class="nm">Paul Meek</div><div class="rl">Hospitality Division</div></div>
+    </div>
+  </div>
+
+  <!-- Mexico -->
+  <div class="z" style="border-color:rgba(251,146,60,.12)">
+    <div class="zt" style="color:var(--orange)">Mexico Operations</div>
+    <div class="n" style="border-left:3px solid var(--orange)" data-t="Ricardo Hernandez|Operations Lead|Mexico clinic & team">
+      <div class="av" style="background:rgba(251,146,60,.12);color:var(--orange)">RH</div>
+      <div><div class="nm">Ricardo Hernandez</div><div class="rl">Operations Lead</div></div>
+    </div>
+    <div class="zg">
+      <div class="s" data-t="Daniela Sepulveda, MD|Physician|Mexico"><div class="sa" style="background:rgba(251,146,60,.08);color:var(--orange)">DS</div><div><div class="sn">Daniela S., MD</div><div class="sr">Physician</div></div></div>
+      <div class="s" data-t="Ivana Meza|Operations|Mexico"><div class="sa" style="background:rgba(251,146,60,.08);color:var(--orange)">IM</div><div><div class="sn">Ivana Meza</div><div class="sr">Operations</div></div></div>
+      <div class="s" data-t="Jazmin Zuniga|Operations|Mexico"><div class="sa" style="background:rgba(251,146,60,.08);color:var(--orange)">JZ</div><div><div class="sn">Jazmin Zuniga</div><div class="sr">Operations</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ RIGHT: SAM'S REPORTS ═══ -->
+<div class="col-r">
+  <div class="lw"><span class="lb">Reports to Sam Whiting, CSO</span></div>
+
+  <!-- Top tier: Erol + Matt -->
+  <div class="zr">
+    <div class="z" style="border-color:rgba(244,114,182,.12);flex:1">
+      <div class="zt" style="color:var(--pink)">Technology & E-Commerce</div>
+      <div class="n" style="border-left:3px solid var(--pink)" data-t="Erol / RareFin Technologies|CTO|Platform, integrations, dev team, ecomm">
+        <div class="av" style="background:rgba(244,114,182,.12);color:var(--pink)">ET</div>
+        <div><div class="nm">Erol / RareFin</div><div class="rl">CTO</div></div>
+      </div>
+      <div class="zt" style="color:var(--blue);font-size:.5rem">E-Commerce</div>
+      <div class="zg">
+        <div class="s" data-t="Leah Hall|E-Commerce Director|Shopify, product operations, ecomm strategy"><div class="sa" style="background:rgba(96,165,250,.12);color:var(--blue)">LH</div><div><div class="sn">Leah Hall</div><div class="sr">E-Commerce Director</div></div></div>
+      </div>
+      <div class="zt" style="color:var(--pink);font-size:.5rem">Development</div>
+      <div class="zg">
+        <div class="s" data-t="Sary Abi-Hassan|Developer|Short-term contractor"><div class="sa" style="background:rgba(244,114,182,.08);color:var(--pink)">SA</div><div><div class="sn">Sary A-H</div><div class="sr">Developer</div></div></div>
+        <div class="s" data-t="Fadi Karroum|Developer|Short-term contractor"><div class="sa" style="background:rgba(244,114,182,.08);color:var(--pink)">FK</div><div><div class="sn">Fadi Karroum</div><div class="sr">Developer</div></div></div>
+      </div>
+    </div>
+
+    <div class="z" style="border-color:rgba(251,180,91,.12);flex:1">
+      <div class="zt" style="color:var(--gold)">Labs</div>
+      <div class="n" style="border-left:3px solid var(--gold)" data-t="Matthew Coan|Director, Lumati Labs|Hardware, inventory, delivery, field service">
+        <div class="av" style="background:rgba(251,180,91,.12);color:var(--gold)">MC</div>
+        <div><div class="nm">Matthew Coan</div><div class="rl">Director, Labs</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Second tier: Drew + Sales + Marketing -->
+  <div class="zr">
+    <!-- Drew Operations -->
+    <div class="z" style="border-color:rgba(52,211,153,.12);flex:1">
+      <div class="zt" style="color:var(--green)">Operations</div>
+      <div class="n" style="border-left:3px solid var(--green)" data-t="Drew Stacy|EVP Operations|Memberships, operational processes">
+        <div class="av" style="background:rgba(52,211,153,.12);color:var(--green)">DS</div>
+        <div><div class="nm">Drew Stacy</div><div class="rl">EVP Operations</div></div>
+      </div>
+      <div class="zt" style="color:var(--purple);font-size:.5rem">Memberships</div>
+      <div class="zg">
+        <div class="s" data-t="Lynda Ward|Client Success & Memberships|Renewals, onboarding, retention"><div class="sa" style="background:rgba(167,139,250,.1);color:var(--purple)">LW</div><div><div class="sn">Lynda Ward</div><div class="sr">Client Success</div></div></div>
+        <div class="s" data-t="Dr. Daniel Roney|Membership Data Review|Patient protocols & data"><div class="sa" style="background:rgba(167,139,250,.1);color:var(--purple)">DR</div><div><div class="sn">Dr. Roney</div><div class="sr">Data Review</div></div></div>
+      </div>
+    </div>
+
+    <!-- Sales -->
+    <div class="z" style="border-color:rgba(52,211,153,.12);flex:1">
+      <div class="zt" style="color:var(--green)">Sales (direct to Sam)</div>
+      <div class="zg">
+        <div class="s" data-t="Darrell Edwards|HemoDetox Sales|Sales & referral development"><div class="sa" style="background:rgba(52,211,153,.1);color:var(--green)">DE</div><div><div class="sn">Darrell Edwards</div><div class="sr">HemoDetox Sales</div></div></div>
+        <div class="s" data-t="Aaron Perez|Sales|Sales support"><div class="sa" style="background:rgba(52,211,153,.1);color:var(--green)">AP</div><div><div class="sn">Aaron Perez</div><div class="sr">Sales</div></div></div>
+      </div>
+    </div>
+
+    <!-- Marketing -->
+    <div class="z" style="border-color:rgba(96,165,250,.12);flex:1">
+      <div class="zt" style="color:var(--blue)">Marketing</div>
+      <div class="n" style="border-left:3px solid var(--blue)" data-t="Sarah Achleithner|Head of Marketing|Digital, social, email, ads">
+        <div class="av" style="background:rgba(96,165,250,.12);color:var(--blue)">SA</div>
+        <div><div class="nm">Sarah Achleithner</div><div class="rl">Head of Marketing</div></div>
+      </div>
+      <div class="zg">
+        <div class="s" data-t="Grace Ivy Creative|Creative Director|Brochures, website, marketing materials"><div class="sa" style="background:rgba(96,165,250,.08);color:var(--blue)">GI</div><div><div class="sn">Grace Ivy</div><div class="sr">Creative Director</div></div></div>
+        <div class="s" data-t="Isaac Perez|Media Manager|Photo shoots, video content & editing"><div class="sa" style="background:rgba(96,165,250,.08);color:var(--blue)">IP</div><div><div class="sn">Isaac Perez</div><div class="sr">Media Manager</div></div></div>
+        <div class="s" data-t="Micah Carroll|Social Media & Design|Social media assets & graphic design"><div class="sa" style="background:rgba(96,165,250,.08);color:var(--blue)">MC</div><div><div class="sn">Micah Carroll</div><div class="sr">Social & Design</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /cols -->
+</div><!-- /page -->
+
+<div class="tip" id="tip"></div>
+<script>
+const t=document.getElementById('tip');
+document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-t]');if(!el){t.classList.remove('on');return}const[n,r,d]=el.dataset.t.split('|');t.innerHTML=`<b>${n}</b><i>${r}</i>${d?`<em>${d}</em>`:''}`;t.classList.add('on')});
+document.addEventListener('mousemove',e=>{t.style.left=(e.clientX+14)+'px';t.style.top=(e.clientY+14)+'px'});
+document.addEventListener('mouseout',e=>{if(!e.target.closest('[data-t]'))t.classList.remove('on')});
+</script>
+</body>
+</html>
